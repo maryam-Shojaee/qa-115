@@ -5,7 +5,7 @@ MIN_LEN=9
 MAX_LEN=MIN_LEN+4
 
 def parking_fee(hours):
-    if hourse <=FREE_HOURS:
+    if hours <=FREE_HOURS:
         return 0
     fee=RATE *(hours-FREE_HOURS)
     if fee > DAILY_CAP:
